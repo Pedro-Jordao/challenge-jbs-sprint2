@@ -1,0 +1,48 @@
+/* Estilos gerais */
+:root {
+  --orange: #ff7a00;
+  --orange-soft: #ffe9d6;
+  --gray-100: #f8f9fa;
+  --gray-200: #f1f3f5;
+  --gray-300: #dee2e6;
+  --gray-600: #6c757d;
+  --radius-lg: 1.25rem;
+}
+
+body {
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background-color: var(--gray-100);
+}
+
+.text-orange { color: var(--orange)!important; }
+.bg-orange { background-color: var(--orange)!important; }
+.bg-orange-subtle { background-color: var(--orange-soft)!important; }
+.btn-outline-orange { border-color: var(--orange); color: var(--orange); }
+.btn-outline-orange:hover { background: var(--orange); color: #fff; }
+
+.feature-card { transition: transform .2s, box-shadow .2s; border-radius: var(--radius-lg); }
+.feature-card:hover { transform: translateY(-4px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.08)!important; }
+
+.card-link-stretch .card { cursor: pointer; }
+
+.rounded-4 { border-radius: var(--radius-lg)!important; }
+
+.list-group-item.active-orange { background: var(--orange-soft); border: none; }
+
+.badge.bg-orange-subtle { font-weight: 500; }
+
+/* Medalhas */
+.medal-progress-card .progress { height: 6px; }
+
+/* Ranking */
+.ranking-medal { font-size: 1.1rem; }
+
+/* Recompensas */
+.recompensa-card { border: 1px solid var(--gray-300); }
+.recompensa-card.completed { border-color: var(--orange); }
+
+/* Pequenas melhorias de espaçamento */
+.navbar-brand { letter-spacing: .5px; }
+
+/* Scroll behavior suave */
+html { scroll-behavior: smooth; }

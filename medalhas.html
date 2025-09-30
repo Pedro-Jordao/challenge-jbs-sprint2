@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Medalhas - Programa de Incentivos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-orange" href="index.html">Swift Incentivos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Tela Inicial</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="progressoDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Progresso</a>
+            <ul class="dropdown-menu" aria-labelledby="progressoDropdown">
+              <li><a class="dropdown-item" href="progresso.html">Visão Geral</a></li>
+              <li><a class="dropdown-item" href="progresso-semanal.html">Progresso Semanal</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="ranking.html">Ranking</a></li>
+          <li class="nav-item"><a class="nav-link active" href="medalhas.html">Medalhas</a></li>
+          <li class="nav-item"><a class="nav-link" href="recompensas.html">Recompensas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container pt-5 mt-4">
+    <h1 class="h4 my-4">Progresso das medalhas</h1>
+    <div class="row g-4" id="medalhasGrid">
+      <!-- JS inject -->
+    </div>
+    <div class="mt-4">
+      <a href="index.html" class="btn btn-outline-secondary btn-sm">Voltar</a>
+    </div>
+  </main>
+
+  <footer class="text-center small text-secondary py-4">
+    &copy; 2025 Programa de Incentivos Swift
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="./assets/js/medalhas.js"></script>
+</body>
+</html>
+
+
