@@ -14,7 +14,15 @@ if(ol){
     const medal = idx===0?'🥇':idx===1?'🥈':idx===2?'🥉':'';
     const li = document.createElement('li');
     li.className='list-group-item d-flex justify-content-between align-items-center py-3';
-    li.innerHTML=`<div><span class='me-2 ranking-medal'>${medal}</span><strong>${p.nome}</strong><div class='small text-secondary'>${formatPts(p.pontos)}</div></div>`;
+    li.innerHTML = `
+  <div class='d-flex flex-row'>
+    <span class='me-2 ranking-medal'>${medal}</span>
+    <div class='d-flex flex-column align-items-end'>
+      <strong>${p.nome}</strong>
+      <div class='small text-secondary'>${formatPts(p.pontos)}</div>
+    </div>
+  </div>
+`;
     ol.appendChild(li);
   });
 }
